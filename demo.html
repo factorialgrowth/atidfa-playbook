@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AuraCam Pro | Cinematic Minimalist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Explainer Overlay & Modal -->
+  <div id="tooltip-overlay"></div>
+  <div id="tooltip-modal" class="tooltip-modal">
+    <button class="tooltip-close">&times;</button>
+    <div class="tooltip-tag" id="tt-tag">Framework Element</div>
+    <h3 class="tooltip-title" id="tt-title">Title</h3>
+    <div class="tooltip-body" id="tt-body">Description goes here.</div>
+  </div>
+
+  <!-- HELLO BAR -->
+  <div class="hello-bar">
+    Free Worldwide Shipping & 30-Day Money-Back Guarantee
+    <div class="hotspot" style="top: 50%; left: calc(50% + 220px);" 
+         data-tag="ATIDFA: Part One" 
+         data-title="Trust and Credibility (The Hello Bar)" 
+         data-body="Before you sell, you must establish safety. Add a thin banner at the very top of the page that builds immediate trust (e.g., Shipping, Guarantees)."></div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav style="padding: 1.5rem 2rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border);">
+    <div style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; letter-spacing: 1px;">AURACAM</div>
+    <div style="display: flex; gap: 2.5rem; font-size: 0.9rem; font-weight: 500; color: var(--text-secondary);">
+      <span style="cursor:pointer; color: var(--text-primary);">Overview</span>
+      <span style="cursor:pointer;">Tech Specs</span>
+      <span style="cursor:pointer;">Gallery</span>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="container hero">
+    <div class="hero-text fade-in">
+      <div class="review-summary">
+        <div class="stars">★★★★★</div>
+        <span>Rated 4.9/5 by 2,365 creators</span>
+        <div class="hotspot" style="top: 50%; left: -30px;" 
+             data-tag="ATIDFA: Part One" 
+             data-title="Immediate Social Proof" 
+             data-body="Right under the headline, provide instant validation. If a user sees thousands have purchased, perceived risk plummets."></div>
+      </div>
+      
+      <h1 style="position: relative;">
+        Professional video, simplified.
+        <div class="hotspot" style="top: 20%; right: -20px;" 
+             data-tag="ATIDFA: Part One" 
+             data-title="Strong Value Proposition (Emotive Headline)" 
+             data-body="The headline is not the place to be clever; it is the place to be clear. Don't just state the name of the product. Tell the customer what it does for them."></div>
+      </h1>
+      
+      <p>The world's first AI-powered 4K mirrorless camera that automatically focuses, color-grades, and stabilizes your footage in real-time. No technical experience required.</p>
+      
+      <span class="price" style="position: relative;">
+        $1,299.00
+        <div class="hotspot" style="top: 50%; left: 120px;" 
+             data-tag="ATIDFA: Part One" 
+             data-title="Urgency and Scarcity" 
+             data-body="Give them a reason to act today. You can place ethical nudges near the price like 'Low Stock' to avoid them bookmarking and forgetting."></div>
+      </span>
+      
+      <div style="position: relative; max-width: 400px;">
+        <button class="btn">Buy Now</button>
+        <button class="btn-ghost">Watch the film</button>
+        <div class="hotspot" style="top: 20%; right: -20px;" 
+             data-tag="ATIDFA: Part One" 
+             data-title="One Clear Call to Action" 
+             data-body="Your CTA must be visually striking. Pair this button with safe checkout badges beneath it to reduce payment friction."></div>
+      </div>
+      
+      <div class="trust-badges" style="justify-content: flex-start; margin-top: 1.5rem;">
+        <span>🔒 Secure Checkout</span>
+        <span>💳 Apple Pay / Visa</span>
+      </div>
+    </div>
+    <div class="hero-image fade-in" style="position: relative;">
+      <img src="assets/camera_hero_light.png" alt="AuraCam Pro" class="product-image" style="box-shadow: none;">
+      <div class="hotspot" style="top: 20%; right: 10%;" 
+           data-tag="ATIDFA: Part One" 
+           data-title="High-Fidelity Product Imagery" 
+           data-body="Users cannot touch your product, so imagery does the heavy lifting. Avoid generic stock. Use clear, aspirational images."></div>
+    </div>
+  </section>
+
+  <!-- TRANSFORMATION SECTION -->
+  <section class="bg-surface">
+    <div class="container transform-grid">
+      <div class="fade-in" style="position: relative;">
+        <img src="assets/camera_transformation_light.png" alt="3 Step Process" class="product-image" style="box-shadow: none;">
+        <div class="hotspot" style="top: 50%; left: 50%;" 
+             data-tag="ATIDFA: Part Two" 
+             data-title="Transformation (Rule of Three)" 
+             data-body="Showcase a clear, 3-step transformation. The human brain loves patterns of three. Step 1: Unbox. Step 2: Action. Step 3: Payoff. Pair with visual anchors!"></div>
+      </div>
+      <div class="fade-in">
+        <h2>From box to blockbuster.</h2>
+        <p>People don't buy products; they buy better versions of themselves. We've eliminated the steep learning curve of professional videography so you can focus on the story.</p>
+        <ol style="color: var(--text-secondary); margin-left: 1.5rem; line-height: 2.2; margin-top: 2rem;">
+          <li><strong style="color:var(--text-primary);">Unbox & Power On:</strong> Simple, intuitive setup.</li>
+          <li><strong style="color:var(--text-primary);">Point & Shoot:</strong> Let the AI autofocus and stabilize.</li>
+          <li><strong style="color:var(--text-primary);">Share Masterpieces:</strong> Transfer wirelessly and amaze your audience.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIFESTYLE GALLERY (NEW) -->
+  <section class="container" style="padding: 6rem 2rem 2rem 2rem; position: relative;">
+    <div class="text-center fade-in" style="text-align: center; margin-bottom: 3rem;">
+      <h2>Shot on AuraCam.</h2>
+      <p style="max-width: 600px; margin: 0 auto;">Experience the true-to-life color science and incredible dynamic range.</p>
+    </div>
+    <div class="fade-in" style="position: relative;">
+      <img src="assets/lifestyle_gallery.png" alt="Cinematic Landscape" class="product-image">
+      <div class="hotspot" style="top: 10%; right: 5%;" 
+             data-tag="ATIDFA: Content Expansion" 
+             data-title="Visual Proof (Lifestyle)" 
+             data-body="Adding robust lifestyle imagery bulks up the page and provides visceral, undeniable proof of the product's quality, making it feel more professional."></div>
+    </div>
+  </section>
+
+  <!-- INTEREST / FEATURES SECTION -->
+  <section class="container">
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: start;">
+      <div class="fade-in" style="position: relative;">
+        <h2>Engineered for creators.</h2>
+        <p>We packed cinema-grade technology into a minimalist body, so you never have to compromise on quality.</p>
+        <img src="assets/camera_hero_light.png" alt="Camera Side Profile" style="width: 100%; max-width: 400px; margin-top: 2rem;">
+      </div>
+      <div class="fade-in" style="position: relative;">
+        <div class="hotspot" style="top: 0; right: 0;" 
+           data-tag="ATIDFA: Part Three" 
+           data-title="Interest (The 'So What?' Test)" 
+           data-body="Always lead with the benefit, and justify it with the feature. Take every feature and ask 'So what?' until you find the emotional core."></div>
+        <ul class="feature-list">
+          <li>
+            <div class="feature-title">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              8K Full-Frame Sensor
+            </div>
+            <p style="margin-bottom: 0;"><strong>Feature:</strong> Records in stunning 8K resolution with immense detail.</p>
+            <span class="feature-benefit">Benefit: Never miss a detail of your child's fleeting smile, even when cropping in.</span>
+          </li>
+          <li>
+            <div class="feature-title">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="15" rx="2" ry="2"></rect><polyline points="17 2 12 7 7 2"></polyline></svg>
+              Advanced 5-Axis Gimbal
+            </div>
+            <p style="margin-bottom: 0;"><strong>Feature:</strong> Internal hardware stabilization counteracts movement.</p>
+            <span class="feature-benefit">Benefit: Walk, run, or hike without making your audience dizzy. Pure cinematic smoothness.</span>
+          </li>
+          <li>
+            <div class="feature-title">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              AI Color Science
+            </div>
+            <p style="margin-bottom: 0;"><strong>Feature:</strong> Auto-grades footage instantly inside the camera.</p>
+            <span class="feature-benefit">Benefit: Skip hours of editing on a computer. Your videos look like movies immediately.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH SPECS (NEW) -->
+  <section class="bg-surface">
+    <div class="container fade-in" style="position: relative;">
+      <h2 style="text-align: center; margin-bottom: 3rem;">Technical Specifications</h2>
+      <div class="hotspot" style="top: 0; right: 20%;" 
+             data-tag="ATIDFA: Content Expansion" 
+             data-title="Detailed Specs Grid" 
+             data-body="High-ticket items require logical justification. A detailed specs table satisfies analytical buyers and adds professional weight to the landing page."></div>
+      <table class="specs-table">
+        <tbody>
+          <tr>
+            <th>Sensor</th>
+            <td>45 Megapixel Full-Frame CMOS</td>
+          </tr>
+          <tr>
+            <th>Video Resolution</th>
+            <td>8K RAW up to 30p, 4K up to 120p</td>
+          </tr>
+          <tr>
+            <th>Autofocus</th>
+            <td>Dual Pixel AI with Eye Tracking (Human/Animal)</td>
+          </tr>
+          <tr>
+            <th>Stabilization</th>
+            <td>In-Body Image Stabilization (IBIS) up to 8 stops</td>
+          </tr>
+          <tr>
+            <th>Weight</th>
+            <td>680g (Body only, including battery)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- DESIRE SECTION (REVIEWS) -->
+  <section class="container">
+    <div class="transform-grid">
+      <div class="fade-in" style="position: relative;">
+        <h2>Don't just take our word for it.</h2>
+        <p>Thousands of amateur filmmakers are capturing their world differently.</p>
+        <div class="hotspot" style="top: 50%; right: -20px;" 
+             data-tag="ATIDFA: Part Four" 
+             data-title="Desire (Social Proof)" 
+             data-body="Turn interest into desire. Structure your reviews deliberately to act as sales copy. Pick reviews that overcome common fears."></div>
+      </div>
+      <div class="fade-in" style="position: relative;">
+        <img src="assets/camera_reviews_light.png" alt="Customer Review" class="product-image" style="box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+        <div class="hotspot" style="top: 10%; right: -10px;" 
+             data-tag="ATIDFA: Part Four" 
+             data-title="UGC & Highlight Keyphrases" 
+             data-body="Text reviews attached to photos/videos are exponentially better. Use real names and verified badges to authenticate."></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRAND STORY (NEW) -->
+  <section class="container fade-in">
+    <div class="story-box" style="position: relative;">
+      <h3 style="margin-bottom: 1rem;">Why we built AuraCam</h3>
+      <p style="font-size: 1.1rem; line-height: 1.8;">"For years, capturing cinematic video required thousands of dollars of gear and a degree in film editing. We believed that anyone should be able to capture their most precious memories in breathtaking quality without the hassle. We built the AuraCam to democratize professional video."</p>
+      <div style="font-weight: bold; margin-top: 1rem;">— The AuraCam Founders</div>
+      <div class="hotspot" style="top: 20px; right: 20px;" 
+             data-tag="ATIDFA: Trust Building" 
+             data-title="The Founder's Story" 
+             data-body="A brand mission builds emotional resonance. People buy from people. A sincere note from the founders increases perceived brand value and trust."></div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="bg-surface" style="position: relative;">
+    <div class="container fade-in">
+      <h2 style="text-align: center; margin-bottom: 3rem;">Questions? We have answers.</h2>
+      
+      <div class="accordion">
+        <div class="hotspot" style="top: -20px; right: 0;" 
+             data-tag="ATIDFA: Part Five" 
+             data-title="F.A.Q. (Objection Handling)" 
+             data-body="If they scrolled this far down, they want to buy but have subconscious objections. Use an accordion format to keep the page visually clean."></div>
+             
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>What if I don't like it?</span>
+            <span>+</span>
+          </div>
+          <div class="accordion-content">
+            <p>We offer a 30-day, no-questions-asked money-back guarantee. Try it risk-free. If it's not for you, just email our support team for a full refund.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>Do I need to buy expensive lenses?</span>
+            <span>+</span>
+          </div>
+          <div class="accordion-content">
+            <p>No! The AuraCam Pro comes with a versatile 24-70mm kit lens that covers 90% of shooting scenarios perfectly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTION SECTION -->
+  <section class="container" style="padding-bottom: 6rem; text-align: center; position: relative;">
+    <div class="fade-in" style="background: #fff; padding: 4rem 2rem; border-radius: 16px; border: 1px solid var(--border); box-shadow: 0 20px 40px rgba(0,0,0,0.04);">
+      <div class="hotspot" style="top: 20px; right: 20px;" 
+           data-tag="ATIDFA: Part Six" 
+           data-title="Action (Final CTA Block)" 
+           data-body="Don't make them scroll back up. Replicate core checkout elements at the bottom. Restate social proof and provide a massive clear buy button."></div>
+           
+      <h2>Ready to shoot cinematic video?</h2>
+      <p style="max-width: 500px; margin: 0 auto 2rem auto;">Includes AuraCam Pro body, 24-70mm Lens, Battery, and 128GB SD Card.</p>
+      <div class="stars">★★★★★</div>
+      <div style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 2rem;">4.9/5 Average Rating</div>
+      <button class="btn" style="max-width: 300px;">Buy Now - $1,299</button>
+      <div class="trust-badges" style="margin-top: 2rem;">
+        <span>🔒 30-Day Guarantee</span>
+        <span>💳 Secure Checkout</span>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
